@@ -1,0 +1,4 @@
+# KNIME per-node execution cache (regenerated on workflow run)
+**/port_*/
+**/internalTables/
+.knimeLock
